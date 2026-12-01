@@ -23,7 +23,7 @@ Undergraduate researcher and software engineer in Semarang, Indonesia building r
 | **ZZLUXORA (`v10.1`)** | [`zzdree.my.id/zzluxora/`](https://zzdree.my.id/zzluxora/) | [`zzluxora`](https://github.com/zzdevxx/zzluxora), [`zzluxora-download`](https://github.com/zzdevxx/zzluxora-download), [`esp32-artnet-dmx`](https://github.com/zzdevxx/esp32-artnet-dmx), [`zz-fixture`](https://github.com/zzdevxx/zz-fixture), [Thesis](https://zzdree.my.id/projects/zzluxora-thesis) | Python 3.15, PySide6/Qt6, NumPy STFT DSP, Art-Net 4 DMX512, ESP32 FreeRTOS |
 | **Banklycs Studio (`v2.7.0`)** | [`zzdree.my.id/banklycs/`](https://zzdree.my.id/banklycs/) | [`banklycs`](https://github.com/zzdevxx/banklycs), [`banklycs-download`](https://github.com/zzdevxx/banklycs-download) | C# (.NET 10 LTS), WebView2, SQLite FTS5 (54,204 songs) |
 | **Kinglight (`v0.2.0`)** | [`zzdree.my.id/kinglight/`](https://zzdree.my.id/kinglight/) | [`kinglight`](https://github.com/zzdevxx/kinglight), [`kinglight-download`](https://github.com/zzdevxx/kinglight-download) | Tauri 2, Rust, React, TypeScript, Three.js, Art-Net |
-| **GIA Deliksari Web** | [`giadeliksari.my.id`](https://giadeliksari.my.id/) | [`gia-deliksari-web`](https://github.com/zzdevxx/gia-deliksari-web) | Next.js 16, React 19, Cloudflare Workers + D1 |
+| **GIA Deliksari Web** | [`giadeliksari.my.id`](https://giadeliksari.my.id/) | [Live Portal](https://giadeliksari.my.id/) (source private) | Next.js 16, React 19, Cloudflare Workers + D1 |
 | **Jelajah Rembang** | [`jelajah-rembang.zzdree.workers.dev`](https://jelajah-rembang.zzdree.workers.dev/) | [`jelajah-rembang`](https://github.com/zzdevxx/jelajah-rembang) | Astro 7, Tailwind CSS v4, Leaflet, Playwright (47 tests) |
 | **zzdree.my.id Hub** | [`zzdree.my.id/home`](https://zzdree.my.id/home) | Portfolio & Edge Reverse Proxy | Astro 7, Cloudflare Workers Static Assets |
 
@@ -39,7 +39,7 @@ Undergraduate researcher and software engineer in Semarang, Indonesia building r
 | **Kana Memory** | Single-file offline JLPT N5 Hiragana, Katakana & Kanji trainer | [Play Online](https://zzdevxx.github.io/kana-memory/) / [`kana-memory`](https://github.com/zzdevxx/kana-memory) |
 | **Proxy Farm 9Router** | Automated proxy harvester, TLS CONNECT verifier & SQLite pool updater | [`proxy-farm-9router`](https://github.com/zzdevxx/proxy-farm-9router) |
 | **CBT Online School** | Edge browser exam delivery platform (PKBM Eagle School) | [Live Site](https://cbt-online.zzdree.workers.dev/) / [Details](https://zzdree.my.id/projects/cbt-online) |
-| **Suara Fajar Deliksari** | LiveKit WebRTC dawn radio & prayer wall source | [`suara-fajar-deliksari`](https://github.com/zzdevxx/suara-fajar-deliksari) |
+| **Suara Fajar Deliksari** | LiveKit WebRTC dawn radio & prayer wall (source private, preview offline) | Next.js, Supabase Realtime, LiveKit |
 | **Archives** | Superseded releases (`zzluxora-v7` to `v9`) & retired inbox prototype | [`zzluxora-v9`](https://github.com/zzdevxx/zzluxora-v9), [`kilat-mail`](https://github.com/zzdevxx/kilat-mail) |
 
 ## Core Stack & Synchronization
